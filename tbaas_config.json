@@ -1,0 +1,8 @@
+{
+  "SecretId": "",
+  "SecretKey": "",
+  "Region": "ap-beijing",
+  "ClusterId": "chainmaker-demo",
+  "ChainId": "chain_demo",
+  "ContractName": "ChainMakerDemo"
+}
